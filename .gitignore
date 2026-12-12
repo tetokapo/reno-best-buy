@@ -4,3 +4,4 @@
 !robots.txt
 !.nojekyll
 !.gitignore
+!*/
